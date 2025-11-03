@@ -1,2 +1,3 @@
-# web-server-with-koa
-koa ve koa-router ile kendi web sunucumuzu yazmak
+## Kodluyoruz Node.js Ödev-6
+
+* [Patika](https://academy.patika.dev/tr/dashboard)
